@@ -1,0 +1,7 @@
+https:push.services.mozilla.com:443:.::3	0	20369	https:push.services.mozilla.com:443:push.services.mozilla.com:443::n:1762546479:h3:y:1759954467:n::|n:y:
+https:contile.services.mozilla.com:443:.::3	0	20369	https:contile.services.mozilla.com:443:contile.services.mozilla.com:443::n:1762546474:h3:y:1759954467:n::|n:y:
+https:csp.withgoogle.com:443:.:^partitionKey=%28https%2Cgoogle.com%29:3	0	20369	https:csp.withgoogle.com:443:csp.withgoogle.com:443::n:1762546487:h3:y:1759954467:n:^partitionKey=%28https%2Cgoogle.com%29:|n:y:
+https:www.gstatic.com:443:.:^partitionKey=%28https%2Cgoogle.com%29:3	0	20369	https:www.gstatic.com:443:www.gstatic.com:443::n:1762546484:h3:y:1759954467:n:^partitionKey=%28https%2Cgoogle.com%29:|n:y:
+https:www.google.com:443:.:^partitionKey=%28https%2Cgoogle.com%29:3	0	20369	https:www.google.com:443:www.google.com:443::n:1762546485:h3:y:1759954467:n:^partitionKey=%28https%2Cgoogle.com%29:|n:y:
+https:location.services.mozilla.com:443:.::3	0	20369	https:location.services.mozilla.com:443:location.services.mozilla.com:443::n:1762546469:h3:y:1759954467:n::|n:y:
+https:www.google.com:443:.:^firstPartyDomain=google-ubuntu-sn.search.suggestions.mozilla:3	0	20369	https:www.google.com:443:www.google.com:443::n:1762546477:h3:y:1759954467:n:^firstPartyDomain=google-ubuntu-sn.search.suggestions.mozilla:|n:y:

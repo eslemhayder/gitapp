@@ -1,0 +1,7 @@
+contile.services.mozilla.com	0	20369	1791490474255,1,0
+www.google.com^firstPartyDomain=google-ubuntu-sn.search.suggestions.mozilla	0	20369	1791490477628,1,0
+www.google.com^partitionKey=%28https%2Cgoogle.com%29	0	20369	1791490479069,1,0
+location.services.mozilla.com	0	20369	1791490469592,1,0
+incoming.telemetry.mozilla.org	0	20369	1791490481595,1,0
+shavar.services.mozilla.com^firstPartyDomain=safebrowsing.86868755-6b82-4842-b301-72671a0db32e.mozilla	0	20369	1791490478429,1,1
+firefox.settings.services.mozilla.com	0	20369	1791490475472,1,0
